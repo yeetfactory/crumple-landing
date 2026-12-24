@@ -498,7 +498,7 @@ export async function createEngine(o: Options): Promise<Engine> {
         inTree < 0 ? -inTree : inTree > treeRun ? treeRun - inTree : 0;
 
       notes.tree(pinned, clamp(inTree / treeRun), site.domain);
-      notes.finale(finaleIn, site.name, site.people.join(' & '));
+      notes.finale(finaleIn, site.name);
     }
 
     // Cheap adaptive quality: sustained jank drops the resolution once.

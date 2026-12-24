@@ -286,7 +286,7 @@ export function createNotes(canvas: HTMLCanvasElement, camera: THREE.Camera) {
     );
   }
 
-  function finale(top: number, name: string, people: string) {
+  function finale(top: number, name: string) {
     if (top > h) return;
     const unit = Math.min(w, h * 1.5);
     lettering(
@@ -296,7 +296,7 @@ export function createNotes(canvas: HTMLCanvasElement, camera: THREE.Camera) {
       `italic 400 ${unit * 0.066}px ${SERIF}`,
     );
     lettering(
-      `${name}, by ${people}`,
+      name,
       w / 2,
       top + h - 34,
       `italic 400 ${Math.max(15, unit * 0.014)}px ${SERIF}`,

@@ -37,9 +37,7 @@ export function Finale() {
   return (
     <section id="finale" className="relative z-10 h-svh min-h-[34rem]">
       <h2 className="sr-only">Pull to yeet this page</h2>
-      <p className="sr-only">
-        {site.name}, by {site.people.join(' and ')}.
-      </p>
+      <p className="sr-only">{site.name}.</p>
       <button
         type="button"
         aria-label="Pull the lever to crumple this page and throw it"
