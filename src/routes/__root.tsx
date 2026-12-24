@@ -1,11 +1,12 @@
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router';
 
+import { site } from '#/site';
+
 import appCss from '../styles.css?url';
 
-const title = 'Yeet Factory';
+const title = site.name;
 
-const description =
-  'Fun projects by Rishikesh and Sriram. Projects upcoming, stay tuned.';
+const description = `Fun projects by ${site.name}. Projects upcoming, stay tuned.`;
 
 export const Route = createRootRoute({
   head: () => ({

@@ -137,7 +137,7 @@ export function Hero() {
         <span className="sr-only">{site.name}: </span>
         <span aria-hidden="true">YEET</span>
         <span className="sr-only">
-          Fun projects by Rishikesh and Sriram. Projects upcoming, stay tuned.
+          Fun projects by {site.name}. Projects upcoming, stay tuned.
         </span>
       </h1>
 
@@ -158,7 +158,7 @@ export function Hero() {
 
       <div className="after-start grid grid-cols-[1fr_auto] items-end gap-4 md:grid-cols-[1fr_auto_1fr]">
         <p className="m-0 max-w-[24rem] font-serif text-[clamp(1.45rem,min(2.7vw,4.4vh),2.5rem)] leading-[1.08] italic">
-          Fun projects by Rishikesh &amp; Sriram.
+          Fun projects by {site.name}.
         </p>
 
         <div className="needs-engine relative">

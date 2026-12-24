@@ -1,6 +1,7 @@
 {
   "name": "crumple-landing",
   "private": true,
+  "license": "GPL-3.0-only",
   "type": "module",
   "packageManager": "bun@1.4.4",
   "engines": {
